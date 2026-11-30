@@ -114,6 +114,7 @@ Always use an app password, never your main password!
  - [deck.blue](https://deck.blue/) - alternative web client with column view
  - [Graysky](https://graysky.app/) - alternative mobile client for both Android and iOS
  - [Kite](https://github.com/callmearta/kite) - alternative web client
+ - [Kairon](https://readkairon.com) - free, offline-first ebook reader for Android and Amazon Fire tablets with an optional BookSky social tab
  - [Klearsky](https://klearsky.pages.dev/) - alternative web client that is "design first"
  - [Langit](https://langit.pages.dev/) - alternative mobile web client
  - [Nootti](https://nootti.com) - alternative native iOS/iPad cross-posting client for Bluesky, Mastodon and Nostr

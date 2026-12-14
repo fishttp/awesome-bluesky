@@ -64,6 +64,7 @@ Always use an app password, never your main password!
  - [bskylog](https://github.com/hidea/app_bskylog) - keep a local copy of all your Bluesky posts
  - [PostPocket](https://apps.apple.com/au/app/postpocket-save-read-later/id6670723615) - iOS app to bookmark posts
  - [Profile Cleaner](https://bsky.jazco.dev/cleanup) - clean up old posts, likes, and reposts from your Bluesky account
+ - [Set to Send](https://settosend.com) - OAuth/DPoP Bluesky scheduler supporting 2–20 part text threads, link cards, photos, video (`video.bsky.app`), CSV bulk import, an idempotent REST API, signed webhooks, and human-reviewed MCP. Free tier (10 posts/mo) and flat $9/mo paid plan.
  - [SkySweeper](https://skysweeper.p8.lu/) - automatically delete old posts
  
 

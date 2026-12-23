@@ -68,6 +68,7 @@ Always use an app password, never your main password!
  
 
 ## Other tools
+- [A1 Lane Post Check](https://a1lane.ai/tools/post-check) - Free, no-sign-up tool to check whether a Bluesky post is publicly reachable and see what the platform returns.
  - [AT Webhooks](https://atprotowebhooks.com) - generally programmable firehose-to-webhook server
  - [bannerizer](https://bannerizer.glitch.me/) - easily crop or resize an image to fit Bluesky's banner size requirements
  - [Best BlueSky Apps](https://bestblueskyapps.com) - a complete directory of best BlueSky apps and tools

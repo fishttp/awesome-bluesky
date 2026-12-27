@@ -58,6 +58,7 @@ Always use an app password, never your main password!
  - [TrendSpotter](https://www.trendspotter.blue/) - Discover trends and viral posts on Bluesky
 
 ## Post Management 
+ - [A1 Lane](https://a1lane.ai) - social scheduler that reads each post back from the platform where it can and records a delivery receipt
  - [bluesky-crossposter](https://github.com/Linus2punkt0/bluesky-crossposter) - python script to crosspost bluesky content to Twitter and Mastodon
  - [Bluesky Thread Composer](https://bluesky-thread-composer.pages.dev/) - easy thread composer & large post splitter
  - [Bluesky Scheduler](https://www.blueskyscheduler.com/) - draft & schedule posts
